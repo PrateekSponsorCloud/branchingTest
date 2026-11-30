@@ -1,5 +1,10 @@
 {
     "name": "John Doe",
     "age": 30,
-    "email": "john.doe@example.com"
+    "email": "john.doe@example.com",
+    "feature1": {
+        "name": "Feature 1",
+        "description": "Feature 1 description",
+        "status": "active"
+    }
 }
